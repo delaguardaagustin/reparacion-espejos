@@ -118,6 +118,9 @@ section{padding:clamp(64px,9vw,110px) 0}
 .gal figure:hover img{transform:scale(1.05)}
 .gal figcaption{position:absolute;inset:auto 0 0 0;padding:28px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff;font-size:.84rem;font-weight:600;line-height:1.3}
 .gal .gr{grid-column:span 2;aspect-ratio:16/10}
+.gal-t figure{aspect-ratio:3/4}
+.gal-t .gr{aspect-ratio:16/10}
+.gal-t .gr img{object-position:50% 45%}
 /* marcas */
 .marcas{display:grid;gap:34px;align-items:center}
 .marcas ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
@@ -199,7 +202,7 @@ footer a{color:var(--cromo)}
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
 .js .rv.si{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.btn:hover{transform:none}}
-@media(min-width:700px){.probs{grid-template-columns:repeat(2,1fr)}.ops{grid-template-columns:repeat(3,1fr)}.gal{grid-template-columns:repeat(4,1fr)}.gal .gr{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}.franja ul{grid-template-columns:repeat(4,1fr)}.pasos{grid-template-columns:repeat(3,1fr)}.cotf .w{grid-template-columns:1fr auto}}
+@media(min-width:700px){.probs{grid-template-columns:repeat(2,1fr)}.ops{grid-template-columns:repeat(3,1fr)}.gal{grid-template-columns:repeat(4,1fr)}.gal .gr{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}.gal-t .gr{grid-row:span 1;aspect-ratio:3/2}.franja ul{grid-template-columns:repeat(4,1fr)}.pasos{grid-template-columns:repeat(3,1fr)}.cotf .w{grid-template-columns:1fr auto}}
 @media(min-width:960px){.nav,.top-wa{display:flex}.hamb{display:none}.hero .w{grid-template-columns:1.08fr 1fr}.marcas,.movil{grid-template-columns:1fr 1fr}.con{grid-template-columns:1fr 1fr}.barra{display:none}footer{padding-bottom:48px}.probs{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
@@ -275,6 +278,16 @@ footer a{color:var(--cromo)}
     <figure class="rv"><img src="assets/g2.jpg" alt="Espejo lateral reparado con su autoadhesivo" loading="lazy"><figcaption>Espejo reparado y terminado</figcaption></figure>
     <figure class="rv"><img src="assets/g5.jpg" alt="Escáner de diagnóstico sobre el volante de un auto" loading="lazy"><figcaption>Diagnóstico con escáner</figcaption></figure>
     <figure class="rv"><img src="assets/sensor.jpg" alt="Reparación del soporte del sensor de lluvia en el parabrisas" loading="lazy"><figcaption>Sensor de lluvia</figcaption></figure><figure class="rv"><img src="assets/g6.jpg" alt="Tablero de un auto desarmado durante un trabajo" loading="lazy"><figcaption>Otros trabajos eléctricos</figcaption></figure>
+  </div>
+  <div class="cab-s rv" style="margin-top:46px"><span class="eti">Taller móvil</span><h2>El taller <em>en su domicilio</em></h2><p>Así llegamos: con el furgón equipado, toldo y mesa de trabajo, llueva o haga sol.</p></div>
+  <div class="gal gal-t">
+    <figure class="gr rv"><img src="assets/taller7.jpg" alt="Furgón de Reparación de Espejos a Domicilio estacionado junto al auto del cliente" loading="lazy" width="960" height="1280"><figcaption>Nuestro furgón, listo para trabajar</figcaption></figure>
+    <figure class="rv"><img src="assets/taller1.jpg" alt="Taller móvil con toldo y mesa de trabajo frente a la casa del cliente" loading="lazy" width="960" height="1280"><figcaption>Taller armado frente a su casa</figcaption></figure>
+    <figure class="rv"><img src="assets/taller5.jpg" alt="Furgón equipado junto a un Mazda CX-5 en el domicilio del cliente" loading="lazy" width="960" height="1280"><figcaption>Atención a un Mazda CX-5</figcaption></figure>
+    <figure class="rv"><img src="assets/taller2.jpg" alt="Taller móvil instalado en un estacionamiento" loading="lazy" width="960" height="1280"><figcaption>También en estacionamientos</figcaption></figure>
+    <figure class="rv"><img src="assets/taller4.jpg" alt="El técnico trabajando en la mesa junto al furgón, en un día de lluvia" loading="lazy" width="960" height="1280"><figcaption>Trabajamos aunque llueva</figcaption></figure>
+    <figure class="rv"><img src="assets/taller3.jpg" alt="Furgón y mesa de trabajo en el pasaje de una casa" loading="lazy" width="960" height="1280"><figcaption>En el pasaje de su casa</figcaption></figure>
+    <figure class="rv"><img src="assets/taller6.jpg" alt="Taller móvil iluminado trabajando de noche junto a un auto" loading="lazy" width="960" height="1280"><figcaption>Y de noche, si hace falta</figcaption></figure>
   </div>
 </div></section>
 
