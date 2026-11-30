@@ -21,6 +21,7 @@
   root.className = 'asis';
   root.hidden = true;
   root.setAttribute('role', 'dialog');
+  root.setAttribute('data-clarity-mask', 'true');
   root.setAttribute('aria-label', 'Asistente de ' + C.negocio);
   root.innerHTML =
     '<header class="asis-head"><div><strong>' + C.negocio + '</strong>' +
